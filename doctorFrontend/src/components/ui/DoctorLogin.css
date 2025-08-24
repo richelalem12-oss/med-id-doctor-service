@@ -1,0 +1,9 @@
+/* Custom styles that Tailwind can't easily handle */
+.login-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #e5e7eb, transparent);
+}
+
+.security-message {
+  text-wrap: balance; /* Better text wrapping */
+}
